@@ -4,5 +4,6 @@
 서버가 접속한 사람에게 이 저장소의 릴리스 주소를 보내 자동으로 받게 하므로, 직접 받을 필요는 없습니다.
 
 - 그림 · 모델 · 셰이더: 코드로 생성(마을 생성기 · 단타 엔진).
-- 글꼴: Gowun Batang, Poiret One (SIL Open Font License 1.1). 라이선스 전문은 팩 안 `assets/film/font/licenses/` 에 있습니다.
+- 글꼴: Gowun Batang, Poiret One, Noto Sans KR, Black Han Sans (SIL Open Font License 1.1). 라이선스 전문은 팩 안 `assets/film/font/licenses/` 에 있습니다.
+- 기술 이펙트 그림: [pixelfx](https://github.com/patch-gg/pixelfx)로 그렸습니다 (MIT License). 라이선스 · 알림은 팩 안 `assets/isekai/licenses/pixelfx/` 에 있습니다.
 - 릴리스 태그는 `v26.3-<팩 sha1 앞 8 자리>` 입니다. 태그마다 한 빌드입니다.
